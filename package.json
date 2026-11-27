@@ -1,0 +1,17 @@
+{
+  "name": "lol-match-announcer",
+  "version": "1.0.0",
+  "description": "Discord bot that announces when tracked League of Legends players win or lose",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
